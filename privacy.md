@@ -1,2 +1,2 @@
 # Privacy policy
-This app is for my personal use. It uploads my own game saves to my own Google Drive and shares no data with anyone.
+I will SELL all your data to EVIL companies (preferably on THE DARK WEB) if you use this.
